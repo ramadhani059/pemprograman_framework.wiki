@@ -431,11 +431,18 @@ Ketikkan pada cmd / terminal script artisan berikut ini untuk menghapus Route Ca
 # Tugas !!!
 1. Praktekkan seluruh poin praktikum yang ada di atas secara **INDIVIDU**.
 2. Terapkan cloning website bootstrap yang telah dikerjakan pada modul 1 praktikum minggu sebelumnya ke dalam project laravel yang anda buat di praktikum ini.
+
     a. Tambahkan Route dan file View baru agar halaman Bootstrap Clone ini bisa diakses dari browser.
+
     b. Jika ada kode css yang perlu ditambahkan, bisa ditambahkan pada file **resources/sass/app.scss**
+
 3. Dokumentasikan hasil praktikum dan soal no.2 tersebut **(screenshot kode program, output pada browser, penjelasan kode program yang ditulis)** dalam bentuk Laporan Praktikum.
 4. **Upload manual** project laravel hasil praktikum ke github (hapus folder **node_modules** & **vendor**).
+
     a. Buat **repository public** baru pada akun github anda.
+
     b. Klik link **"Uploading an existing file"** untuk meng-upload project laravel yang telah anda buat.
+
     c. Cantumkan URL repository yang telah dibuat pada Laporan Praktikum.
+
 5. Kumpulkan Laporan Praktikum **(.pdf)** yang telah dibuat di dalam praktikum + tugas praktikum (no. 2) via **E-Learning** paling lambat sebelum jadwal praktikum minggu depan.
