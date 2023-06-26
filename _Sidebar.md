@@ -1,4 +1,4 @@
 Modul Pemprograman Framework
 * [Modul 0. Pendahuluan](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-0.-Pendahuluan)
 * [Modul 1. Framework CSS (Bootstrap)](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-1.-Framework-CSS-(Bootstrap))
-* [Modul 2. Pengenalan Laravel dan Konfigurasi Awal](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-2.-Pengenalan-Laravel-dan-Konfigurasi-Awal)
+* [Modul 2. Konfigurasi Awal](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-2.-Pengenalan-Laravel-dan-Konfigurasi-Awal)
