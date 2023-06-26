@@ -4,9 +4,13 @@ Pada praktikum kali ini kita akan mulai mempelajari tentang salah satu framework
 
 # **Cara Membuat Project Dengan Framework Bootstrap**
 ### 1. Install dan Jalankan Visual Studio Code
+Download Visual Studio Code pada link berikut: [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 
+Setelah itu, jalankan Visual Studio Code
 ### 2. Struktur Direktori
+Buat struktur direktori project sesuai dengan gambar dibawah ini :
 
+![image](https://github.com/ramadhani059/pemprograman_framework/assets/65058295/531b05e2-92bd-4129-92a1-842945e87ea4)
 ### 3. Struktur Dasar HTML dengan Bootstrap via CDN
 Buka file index.html, kemudian terapkan kode struktur dasar HTML di bawah ini.
 
