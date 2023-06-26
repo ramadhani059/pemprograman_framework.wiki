@@ -419,14 +419,14 @@ Pada praktikum kali ini kita akan mulai memasuki materi awal pada pembelajaran f
 
 ### 13. Praktik View Route List
 Ketikkan pada cmd / terminal script artisan berikut ini:
-> **php artisan route:list**
+   > **php artisan route:list**
 
 ### 14. Praktik Route Caching
 Ketikkan pada cmd / terminal script artisan berikut ini untuk menerapkan Route Caching:
-> **php artisan route:cache**
+   > **php artisan route:cache**
 
 Ketikkan pada cmd / terminal script artisan berikut ini untuk menghapus Route Cache:
-> **php artisan route:clear**
+   > **php artisan route:clear**
 
 # Tugas !!!
 1. Praktekkan seluruh poin praktikum yang ada di atas secara **INDIVIDU**.
