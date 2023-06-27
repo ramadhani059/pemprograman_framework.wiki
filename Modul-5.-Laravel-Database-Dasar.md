@@ -1,7 +1,7 @@
 # **Pendahuluan**
 Pada praktikum kali ini kita akan melanjutkan belajar tentang laravel database. Materi tentang laravel database akan diilustrasikan dalam bentuk studi kasus sederhana secara bertahap. Kegiatan ini agar mahasiswa dapat memahami dan menerapkan manajemen database pada laravel framework.
 
-# **Aktifkan Service MySL dan PhpMyAdmin**
+# **Aktifkan Service MySQL dan PhpMyAdmin**
 1. Buka **XAMPP Control Panel**
 2. Start service **Apache**
 3. Start service **MySQL**
