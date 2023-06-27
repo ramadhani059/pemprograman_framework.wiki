@@ -600,7 +600,7 @@ Pada praktikum kali ini kita akan melanjutkan belajar tentang controller dan vie
 
    d. Terapkan **"Displaying The Validation Errors"** pada Bab ini 
 
-   e. Terapkan **"Repopulating Forms"** pada Bab ini sehingga ketika muncul pesan error pada saat submit form, nilai pada form tidak ter-reset tetapi tetap muncul.
+   e. Terapkan **"Repopulating Forms"** pada Bab ini sehingga value pada form tidak ter-reset tetapi tetap muncul.
 
 # **Tugas !!!**
 1. **Praktekkan** seluruh poin praktikum dan **jawab** seluruh poin pertanyaan yang ada di atas secara **INDIVIDU**.
