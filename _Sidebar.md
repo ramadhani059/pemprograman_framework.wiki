@@ -4,3 +4,4 @@ Modul Pemprograman Framework
 * [Modul 2. Pengenalan dan Konfigurasi Awal](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-2.-Pengenalan-Laravel-dan-Konfigurasi-Awal)
 * [Modul 3. Routing dan Bundling Asset di Laravel](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-3.-Routing-dan-Bundling-Asset-di-Laravel)
 * [Modul 4. Pengenalan Controller dan View pada Laravel](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-4.-Pengenalan-Controller-dan-View-pada-Laravel)
+* [Modul 5. Laravel Database Dasar](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-5.-Laravel-Database-Dasar)
