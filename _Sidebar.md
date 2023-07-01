@@ -7,3 +7,4 @@ Modul Pemprograman Framework
 * [Modul 5. Laravel Database Dasar](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-5.-Laravel-Database-Dasar)
 * [Modul 6. Laravel Database Tahap Lanjut](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-6.-Laravel-Database-Tahap-Lanjut)
 * [Modul 7. Version Control System (GIT dan GITHUB)](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-7.-Version-Control-System-(GIT-dan-GITHUB))
+* [Modul 8. Laravel Authentication](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-8.-Laravel-Authentication)
