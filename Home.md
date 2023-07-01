@@ -7,3 +7,4 @@ Selamat Datang di Pemprograman Framework Jurusan Sistem Informasi ITTelkom Surab
 * [Modul 3. Routing dan Bundling Asset di Laravel](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-3.-Routing-dan-Bundling-Asset-di-Laravel)
 * [Modul 4. Pengenalan Controller dan View pada Laravel](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-4.-Pengenalan-Controller-dan-View-pada-Laravel)
 * [Modul 5. Laravel Database Dasar](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-5.-Laravel-Database-Dasar)
+* [Modul 6. Laravel Database Tahap Lanjut](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-6.-Laravel-Database-Tahap-Lanjut)
