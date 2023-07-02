@@ -10,3 +10,4 @@ Selamat Datang di Pemprograman Framework Jurusan Sistem Informasi ITTelkom Surab
 * [Modul 6. Laravel Database Tahap Lanjut](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-6.-Laravel-Database-Tahap-Lanjut)
 * [Modul 7. Version Control System (GIT dan GITHUB)](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-7.-Version-Control-System-(GIT-dan-GITHUB))
 * [Modul 8. Laravel Authentication](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-8.-Laravel-Authentication)
+* [Modul 9. Laravel Factory dan File Storage](https://github.com/ramadhani059/pemprograman_framework/wiki/Modul-9.-Laravel-Factory-dan-File-Storage)
