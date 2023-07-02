@@ -106,7 +106,7 @@ Pada praktikum kali ini kita akan melanjutkan belajar tentang laravel database. 
     ```
 
 # **Implementasi Eloquent pada Fitur Form Input Pegawai**
-1. Buka file **EmployeeController** dan ubah query dengan pendekatan **Eloquent Model **pada function **create()** dan **store()** seperti di bawah ini.
+1. Buka file **EmployeeController** dan ubah query dengan pendekatan **Eloquent Model** pada function **create()** dan **store()** seperti di bawah ini.
 
     ```php
     public function create()
