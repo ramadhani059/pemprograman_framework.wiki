@@ -67,23 +67,30 @@ Pada praktikum kali ini kita akan melanjutkan belajar tentang controller dan vie
 6. Buat folder pada **/resources** dengan nama **images**. Letakkan aset gambar/image yang akan kita gunakan pada website kita pada folder tersebut.
 7. Buka file View bernama **welcome.blade.php.** Hapus seluruh kode program yang ada. Kemudian, letakkan dan arahkan file **css** dan **javascript** yang telah didefinisikan di atas, pada file view (blade) menggunakan Blade Directive **@vite()**. Panggil asset gambar/image dengan pendekatan Vite seperti di bawah ini.
    ```html
-   <!DOCTYPE html>
-   <html lang="en">
-   <head>
-       <meta charset="UTF-8">
-       <meta http-equiv="X-UA-Compatible" content="IE=edge">
-       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-       <title>Welcome</title>
-       @vite('resources/sass/app.scss')
-   </head>
-   <body>
-       <div class="container m-5">
-           {{-- Contoh cara mereferensikan gambar di dalam file blade dengan menggunakan pendekatan Vite --}}
-           <img class="img-thumbnail" src="{{ Vite::asset('resources/images/main.svg') }}" alt="image">
-       </div>
-       @vite('resources/js/app.js')
-   </body>
-   </html>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Belajar Controller & View pada Laravel</title>
+        @vite('resources/sass/app.scss')
+    </head>
+    <body>
+        <div class="container text-center my-5">
+            <h1 class="mb-4">Belajar Controller & View pada Laravel</h1>
+            {{-- Contoh cara mereferensikan gambar di dalam file blade dengan menggunakan pendekatan Vite --}}
+            <img class="img-thumbnail" src="{{ Vite::asset('resources/images/laravel.png') }}" alt="image">
+
+            <div class="col-md-2 offset-md-5 mt-4">
+                <div class="d-grid gap-2">
+                    <a class="btn btn-dark" href="">Home</a>
+                </div>
+            </div>
+        </div>
+        @vite('resources/js/app.js')
+    </body>
+    </html>
    ```
 8. Jalankan Vite.
    Untuk mode **development** (jalankan ini saja jika sedang development):
